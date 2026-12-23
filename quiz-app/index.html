@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EdBytes Three-Question Quiz</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="page-wrapper">
+    <main class="quiz-card" aria-labelledby="quiz-title">
+      <header class="quiz-header">
+        <div class="header-top">
+          <span class="badge">EdBytes &middot; Milestone 4</span>
+          <span id="question-counter" class="counter" aria-live="polite">Question 1 of 3</span>
+        </div>
+        <h1 id="quiz-title">Three-Question Quiz</h1>
+        <div class="progress-track" role="progressbar" aria-label="Quiz progress" aria-valuemin="0" aria-valuemax="3" aria-valuenow="0" id="progress-bar-container">
+          <div id="progress-fill" class="progress-fill"></div>
+        </div>
+      </header>
+
+      <section id="quiz-section" class="quiz-section" aria-live="polite">
+        <h2 id="question" class="question-text"></h2>
+        <div id="answers" class="answers-list" role="group" aria-labelledby="question"></div>
+        <p id="feedback" class="feedback" role="status" aria-live="polite" hidden></p>
+
+        <div class="actions">
+          <span id="nav-hint" class="nav-hint">Select an answer to continue.</span>
+          <button id="next" type="button" class="btn btn-primary" disabled>Next Question</button>
+        </div>
+      </section>
+
+      <section id="results-section" class="results-section" aria-live="polite" hidden>
+        <div class="results-badge" id="results-badge" aria-hidden="true">Quiz Complete</div>
+        <h2 class="results-title">Quiz Results</h2>
+        <p id="score" class="score-display"></p>
+        <p id="completion-message" class="completion-message"></p>
+
+        <div class="stats-grid" aria-label="Answer summary">
+          <div class="stat-box stat-total">
+            <span class="stat-value" id="stat-total">3</span>
+            <span class="stat-label">Total</span>
+          </div>
+          <div class="stat-box stat-correct">
+            <span class="stat-value" id="stat-correct">0</span>
+            <span class="stat-label">Correct</span>
+          </div>
+          <div class="stat-box stat-incorrect">
+            <span class="stat-value" id="stat-incorrect">0</span>
+            <span class="stat-label">Incorrect</span>
+          </div>
+        </div>
+
+        <div class="review-block">
+          <h3 class="review-heading">Answer Review</h3>
+          <ul id="review-list" class="review-list"></ul>
+        </div>
+
+        <div class="results-actions">
+          <button id="restart" type="button" class="btn btn-secondary">Restart Quiz</button>
+        </div>
+      </section>
+
+      <p id="error-message" class="feedback feedback-incorrect" role="alert" hidden></p>
+    </main>
+
+    <footer class="page-footer">
+      <p>EdBytes Full Stack Development Internship &middot; TASK-FSD-03</p>
+    </footer>
+  </div>
+</body>
+</html>
